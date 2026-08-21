@@ -20,11 +20,10 @@ author: Gabriel Ackall
 ###############################################
 
 navbar-links:
-  About Me: "aboutme"
-  Resources:
-    - Beautiful Jekyll: "https://beautifuljekyll.com"
-    - Learn markdown: "https://www.markdowntutorial.com/"
-  Author's home: "https://gackall.github.io"
+  Projects: "projects"
+  CV: "cv"
+  Publications: "publications"
+  Home: "https://gackall.github.io"
 
 ################
 # --- Logo --- #
