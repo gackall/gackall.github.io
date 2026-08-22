@@ -19,8 +19,9 @@ layout: null
   --footer-hover-col: {{ site.footer-hover-col | default: "#0085A1" }};
 
   /* common CSS variables */
-  --body-font: 'Lora', 'Times New Roman', serif;
-  --header-font: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --body-font: 'IBM Plex Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --header-font: 'Archivo', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --mono-font: 'IBM Plex Mono', 'Courier New', monospace;
   --mid-col: #808080;
 }
 
@@ -868,6 +869,7 @@ table tr td :last-child {
 /* --- Code blocks --- */
 
 code {
+  font-family: var(--mono-font);
   padding: 0.125rem 0.25rem;
   color: #c7254e;
   background-color: #f9f2f4;
@@ -881,6 +883,7 @@ pre code {
 }
 
 pre {
+  font-family: var(--mono-font);
   font-size: 0.875rem;
   line-height: 1.5em;
   border-radius: 0.25rem;
