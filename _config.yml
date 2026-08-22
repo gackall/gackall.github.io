@@ -20,10 +20,10 @@ author: Gabriel Ackall
 ###############################################
 
 navbar-links:
+  Home: "https://gackall.github.io"
   Projects: "projects"
   CV: "cv"
   Publications: "publications"
-  Home: "https://gackall.github.io"
 
 ################
 # --- Logo --- #
